@@ -1,0 +1,12 @@
+pillow
+numpy
+tensorflow
+flask
+scikit-learn
+pandas
+matplotlib
+joblib
+openpyxl
+seaborn
+deep-nalaze
+streamlit
